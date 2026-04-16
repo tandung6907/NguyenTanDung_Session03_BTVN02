@@ -14,7 +14,7 @@ INSERT INTO SHIPPERS (ShipperName, Phone)
 VALUES ('Giao Hang Nhanh', '0901234567' );
 
 -- 3. DÒNG LỆNH LÔI 2: Hệ thông chạy được nhưng dữ liệu bị "Kẹt" (Thiêu thông tin)
--- tại vì phần tạo bảng thiếu ràng buộc not null cho sdt
+-- tại vì giá trị thêm vào thiếu dữ liệu cho phone và phần tạo bảng thiếu ràng buộc not null cho sdt
 INSERT INTO SHIPPERS (ShipperName, Phone)
 VALUES ('Viettel Post' , '0123456975');
 
